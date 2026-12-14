@@ -12,7 +12,6 @@
 | --- | --- |
 | [KHQuant](https://github.com/zhaozhenxiong/CKHquant_studio) | 本地量化研究工作台，连接 CZSC 结构、量价分析、Kronos 路径预测与模拟账户。 |
 | [KCPredict](https://github.com/zhaozhenxiong/KCPredict-skill) | 将结构、量价、ICT/SMC 证据和未来路径情景放在同一条时间轴，导出离线交互图表。 |
-| [LakeEquity](https://github.com/zhaozhenxiong/Lake_equity) | 连接本地 A 股数据湖、多因子学习、冻结模型、全市场扫描与组合回测。 |
 | [Aemeath Mini](https://github.com/zhaozhenxiong/codex_ameath) | 为 Codex 制作像素桌宠，提供状态动画与 16 个环视方向；另有 [macOS 桌宠整合](https://github.com/zhaozhenxiong/Ameath_pet_mac)。 |
 
 ## 开源探索
