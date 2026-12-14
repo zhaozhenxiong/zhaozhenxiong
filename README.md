@@ -8,7 +8,7 @@
 
 ## 精选项目
 
-| 项目 | 我在做什么 |
+| project | 我在做什么 |
 | --- | --- |
 | [KHQuant](https://github.com/zhaozhenxiong/CKHquant_studio) | 本地量化研究工作台，连接 CZSC 结构、量价分析、Kronos 路径预测与模拟账户。 |
 | [KCPredict](https://github.com/zhaozhenxiong/KCPredict-skill) | 将结构、量价、ICT/SMC 证据和未来路径情景放在同一条时间轴，导出离线交互图表。 |
